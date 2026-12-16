@@ -46,6 +46,15 @@ int addevennos(vector<int>& v, int limit)
         }
     }
     return v.size();
+
+}
+int findindex(const vector<int>& v, int value) {
+    for (int i = 0; i < v.size(); i++) {
+        if (v[i] == value) {
+            return i; // Return the index if found
+        }
+    }
+    return -1; // Return -1 if not found
 }
 int main()
 {
@@ -59,5 +68,6 @@ int main()
     cout << "Count of even numbers: " << counteven(v) << endl;
     cout << "Average of doubled values: " << doublevector(v) << endl;
     cout<< "Size of vector after adding even numbers: " << addevennos(v, limit) << endl;
+    cout<< "Index of value 29: " << findindex(v, 29) << endl;
     return 0;
 }
